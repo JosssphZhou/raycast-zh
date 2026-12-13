@@ -14,7 +14,7 @@ Use https://github.com/JosssphZhou/raycast-zh to make a separate Chinese copy of
 
 <!-- badges:start -->
 <p align="center">
-  <a href="https://github.com/JosssphZhou/raycast-zh/stargazers"><img src="https://img.shields.io/github/stars/JosssphZhou/raycast-zh" alt="GitHub stars"></a>
+  <a href="https://github.com/JosssphZhou/raycast-zh"><img src="https://img.shields.io/github/stars/JosssphZhou/raycast-zh" alt="GitHub stars"></a>
   <a href="https://github.com/JosssphZhou/raycast-zh/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/raycast--zh-0.1.0-blue" alt="raycast-zh 0.1.0"></a>
   <img src="https://img.shields.io/badge/platform-macOS-lightgrey" alt="macOS">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></a>
