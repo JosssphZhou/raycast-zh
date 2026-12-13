@@ -1,0 +1,7002 @@
+{
+  "core": [
+    {
+      "from": [
+        " · ",
+        " failed"
+      ],
+      "to": [
+        " · ",
+        " 次失败"
+      ]
+    },
+    {
+      "from": [
+        " · configured ",
+        "×"
+      ],
+      "to": [
+        " · 已配置 ",
+        " 次"
+      ]
+    },
+    {
+      "from": [
+        " · removed ",
+        "×"
+      ],
+      "to": [
+        " · 已移除 ",
+        " 次"
+      ]
+    },
+    {
+      "from": [
+        " · retried ",
+        "×"
+      ],
+      "to": [
+        " · 已重试 ",
+        " 次"
+      ]
+    },
+    {
+      "from": [
+        " • Backoff: ",
+        ""
+      ],
+      "to": [
+        " • 退避等待：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " • Consecutive: ",
+        ""
+      ],
+      "to": [
+        " • 连续次数：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " • Error: ",
+        ""
+      ],
+      "to": [
+        " • 错误：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " • Failures: ",
+        ""
+      ],
+      "to": [
+        " • 失败次数：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " • Last: ",
+        ""
+      ],
+      "to": [
+        " • 上次：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " • Next: ",
+        ""
+      ],
+      "to": [
+        " • 下次：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " • Queued: ",
+        ""
+      ],
+      "to": [
+        " • 排队数：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " • Reason: ",
+        ""
+      ],
+      "to": [
+        " • 原因：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " ",
+        " installed via Ollama"
+      ],
+      "to": [
+        "",
+        " ",
+        " 已通过 Ollama 安装"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " ",
+        " model provider"
+      ],
+      "to": [
+        "",
+        " ",
+        " 模型提供商"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " ",
+        " not understood by this build · ",
+        ""
+      ],
+      "to": [
+        "",
+        " ",
+        "无法被此版本识别 · ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " ",
+        " staying only on this device because each exceeds the Cloud Sync per-item size limit."
+      ],
+      "to": [
+        "",
+        " ",
+        "仅保留在此设备上，因为每项都超出了云同步的单项大小限制。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (",
+        " item",
+        ")"
+      ],
+      "to": [
+        "",
+        "（",
+        " 个项目",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (Copy)"
+      ],
+      "to": [
+        "",
+        "（副本）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (Default)"
+      ],
+      "to": [
+        "",
+        "（默认）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (Detected)"
+      ],
+      "to": [
+        "",
+        "（已检测）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (Unavailable)"
+      ],
+      "to": [
+        "",
+        "（不可用）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (current)"
+      ],
+      "to": [
+        "",
+        "（当前）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " - ",
+        " - ",
+        " commands"
+      ],
+      "to": [
+        "",
+        " - ",
+        " - ",
+        " 个命令"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " AI Command"
+      ],
+      "to": [
+        "",
+        " AI 命令"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Auto model preference"
+      ],
+      "to": [
+        "",
+        " 自动模型偏好"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Copy"
+      ],
+      "to": [
+        "",
+        " 副本"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Days"
+      ],
+      "to": [
+        "",
+        " 天"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Installation"
+      ],
+      "to": [
+        "",
+        " 安装"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Is Still Open"
+      ],
+      "to": [
+        "",
+        " 仍在运行"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Members"
+      ],
+      "to": [
+        "",
+        " 位成员"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Permission Required"
+      ],
+      "to": [
+        "需要 ",
+        " 权限"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Permission"
+      ],
+      "to": [
+        "",
+        "权限"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Prompt & Framing"
+      ],
+      "to": [
+        "",
+        " 提示词与上下文设定"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Results"
+      ],
+      "to": [
+        "",
+        " 个结果"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Session"
+      ],
+      "to": [
+        "",
+        " 会话"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Update"
+      ],
+      "to": [
+        "",
+        " 更新"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Webhooks"
+      ],
+      "to": [
+        "",
+        " 个 Webhook"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Your changes are kept in the stash \"",
+        "\"."
+      ],
+      "to": [
+        "",
+        " 你的更改保存在暂存记录“",
+        "”中。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " access has been granted"
+      ],
+      "to": [
+        "",
+        " 访问权限已授予"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " added"
+      ],
+      "to": [
+        "",
+        " 已添加"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " added, but could not open editor"
+      ],
+      "to": [
+        "",
+        " 已添加，但无法打开编辑器"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " already uses this hotkey."
+      ],
+      "to": [
+        "",
+        " 已使用此快捷键。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " can't receive Screen Awareness"
+      ],
+      "to": [
+        "",
+        " 无法接收屏幕感知内容"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " can't receive files"
+      ],
+      "to": [
+        "",
+        " 无法接收文件"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " can't see images"
+      ],
+      "to": [
+        "",
+        " 无法识别图片"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " chance"
+      ],
+      "to": [
+        "",
+        " 概率"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " changed since the AI edited ",
+        ": ",
+        ". Reverting replaces those changes too. Undo Revert brings them back."
+      ],
+      "to": [
+        "",
+        " 在 AI 编辑 ",
+        " 后又发生了更改：",
+        "。还原也会覆盖这些更改，撤销还原可将其恢复。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " compatibility issue"
+      ],
+      "to": [
+        "",
+        " 兼容性问题"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " does not allow ",
+        ""
+      ],
+      "to": [
+        "",
+        " 不允许 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " emptied"
+      ],
+      "to": [
+        "",
+        " 已清空"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " examples"
+      ],
+      "to": [
+        "",
+        " 示例"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " extensions"
+      ],
+      "to": [
+        "",
+        " 个扩展"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " failed"
+      ],
+      "to": [
+        "",
+        " 失败"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " failing"
+      ],
+      "to": [
+        "",
+        " 项未通过"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " files (",
+        ")"
+      ],
+      "to": [
+        "",
+        " 个文件（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " files changed"
+      ],
+      "to": [
+        "",
+        " 个文件已更改"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " files couldn't be restored"
+      ],
+      "to": [
+        "",
+        " 个文件无法恢复"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " files in ",
+        "",
+        ""
+      ],
+      "to": [
+        "",
+        " 个文件，耗时 ",
+        "",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " files indexed before stopping"
+      ],
+      "to": [
+        "停止前已为 ",
+        " 个文件建立索引"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " for ",
+        ""
+      ],
+      "to": [
+        "",
+        "，用于 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " hotkeys weren't added"
+      ],
+      "to": [
+        "",
+        " 个快捷键未添加"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " images use an unsupported format"
+      ],
+      "to": [
+        "",
+        " 张图片使用了不支持的格式"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " in ",
+        "…"
+      ],
+      "to": [
+        "",
+        "，等待 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " in one week"
+      ],
+      "to": [
+        "",
+        "（一周后）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " in two weeks"
+      ],
+      "to": [
+        "",
+        "（两周后）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " installed"
+      ],
+      "to": [
+        "已安装 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " is checked out in another worktree"
+      ],
+      "to": [
+        "",
+        " 已在另一个工作树中检出"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " is on. Content indexing uses CPU and battery; resuming keeps it running until ",
+        " turns off or you quit Raycast."
+      ],
+      "to": [
+        "",
+        " 已开启。内容索引会占用 CPU 并消耗电量；恢复后将持续运行，直到 ",
+        " 关闭或退出 Raycast。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " is unavailable"
+      ],
+      "to": [
+        "",
+        " 不可用"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " items (text, images, files, links)"
+      ],
+      "to": [
+        "",
+        " 个条目（文本、图片、文件、链接）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " items in ",
+        " ms"
+      ],
+      "to": [
+        "",
+        " 个条目，用时 ",
+        " 毫秒"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " journal incomplete"
+      ],
+      "to": [
+        "",
+        " 日志不完整"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " journal read failed"
+      ],
+      "to": [
+        "读取 ",
+        " 日志失败"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " journal unavailable"
+      ],
+      "to": [
+        "",
+        " 日志不可用"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " label"
+      ],
+      "to": [
+        "",
+        "标签"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " lineage mismatch"
+      ],
+      "to": [
+        "",
+        " 关联关系不匹配"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " markdown notes"
+      ],
+      "to": [
+        "",
+        " 篇 Markdown 笔记"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " minutes"
+      ],
+      "to": [
+        "",
+        " 分钟"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " missed the prompt cache"
+      ],
+      "to": [
+        "",
+        " 未命中提示词缓存"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " models"
+      ],
+      "to": [
+        "",
+        " 个模型"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " more items are"
+      ],
+      "to": [
+        "另有 ",
+        " 项"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " more lines not read"
+      ],
+      "to": [
+        "还有 ",
+        " 行未读取"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " more"
+      ],
+      "to": [
+        "另有 ",
+        " 项"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " ms (",
+        " chars)"
+      ],
+      "to": [
+        "",
+        " 毫秒（",
+        " 个字符）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " needs a terminal"
+      ],
+      "to": [
+        "",
+        " 需要终端"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " notes imported",
+        ""
+      ],
+      "to": [
+        "已导入 ",
+        " 篇笔记",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " notes in ",
+        " ms"
+      ],
+      "to": [
+        "",
+        " 篇笔记，用时 ",
+        " 毫秒"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " notes were created before the failure"
+      ],
+      "to": [
+        "失败前已创建 ",
+        " 篇笔记"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " of ",
+        " files selected"
+      ],
+      "to": [
+        "已选择 ",
+        " 个文件，共 ",
+        " 个"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " of ",
+        " records match"
+      ],
+      "to": [
+        "匹配 ",
+        " 条记录，共 ",
+        " 条"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " of ",
+        " requests · ",
+        " · ",
+        ""
+      ],
+      "to": [
+        "",
+        " / ",
+        " 次请求 · ",
+        " · ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " of ",
+        ""
+      ],
+      "to": [
+        "",
+        " / ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " of AI usage every month"
+      ],
+      "to": [
+        "每月 ",
+        " AI 用量"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " of the context window used"
+      ],
+      "to": [
+        "已使用 ",
+        " 的上下文窗口"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " openings"
+      ],
+      "to": [
+        "",
+        " 次打开"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " out of ",
+        " credits used"
+      ],
+      "to": [
+        "已用 ",
+        " / ",
+        " 积分"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " pages"
+      ],
+      "to": [
+        "",
+        " 页"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " paired ",
+        " checked"
+      ],
+      "to": [
+        "已检查 ",
+        " ",
+        "的配对状态"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " processed · ",
+        " remaining"
+      ],
+      "to": [
+        "已处理 ",
+        " · 剩余 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " pull requests"
+      ],
+      "to": [
+        "",
+        " 个拉取请求"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " quicklink"
+      ],
+      "to": [
+        "",
+        "快捷链接"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " quicklinks imported",
+        ""
+      ],
+      "to": [
+        "已导入 ",
+        " 个快捷链接",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " required to paste"
+      ],
+      "to": [
+        "粘贴需要 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " requires ",
+        ""
+      ],
+      "to": [
+        "",
+        " 需要 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " requires an available Raycast-hosted model."
+      ],
+      "to": [
+        "",
+        " 需要可用的 Raycast 托管模型。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " screenshot folders unavailable"
+      ],
+      "to": [
+        "",
+        " 个截图文件夹不可用"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " set to ",
+        ""
+      ],
+      "to": [
+        "",
+        " 已设为 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " snapshot unavailable"
+      ],
+      "to": [
+        "",
+        " 快照不可用"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " snippets imported",
+        ""
+      ],
+      "to": [
+        "已导入 ",
+        " 个文本片段",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " snoozed"
+      ],
+      "to": [
+        "",
+        " 已设为稍后提醒"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " threads"
+      ],
+      "to": [
+        "",
+        " 个对话"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " unchanged lines"
+      ],
+      "to": [
+        "",
+        " 行未更改"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " unresolved threads"
+      ],
+      "to": [
+        "",
+        " 条未解决的讨论"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " will be able to run AI chats on this computer and use its tools until you disconnect it."
+      ],
+      "to": [
+        "",
+        " 将能够在此电脑上运行 AI 对话并使用其工具，直至你断开连接。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " will be indexed again, and won't be excluded automatically a second time. This may cause increased background CPU and disk usage."
+      ],
+      "to": [
+        "将重新索引 ",
+        "，且不再自动排除它。这可能会增加后台 CPU 和磁盘占用。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " will be removed from your contacts. This cannot be undone."
+      ],
+      "to": [
+        "",
+        " 将从通讯录中删除。此操作无法撤销。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " will no longer be upranked in search results. Using it again will increase its ranking over time."
+      ],
+      "to": [
+        "",
+        " 将不再优先显示在搜索结果中。再次使用会逐渐提高其排名。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " window",
+        " could not be minimized"
+      ],
+      "to": [
+        "",
+        " 个窗口",
+        "无法最小化"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " window",
+        " could not be positioned"
+      ],
+      "to": [
+        "",
+        " 个窗口",
+        "无法定位"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " with local changes"
+      ],
+      "to": [
+        "",
+        "，含本地更改"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " worktrees"
+      ],
+      "to": [
+        "",
+        " 个工作树"
+      ]
+    },
+    {
+      "from": [
+        "",
+        "% battery",
+        ""
+      ],
+      "to": [
+        "",
+        "% 电量",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        "% signal strength"
+      ],
+      "to": [
+        "信号强度 ",
+        "%"
+      ]
+    },
+    {
+      "from": [
+        "",
+        "% used"
+      ],
+      "to": [
+        "已用 ",
+        "%"
+      ]
+    },
+    {
+      "from": [
+        "",
+        ", but some changes conflicted"
+      ],
+      "to": [
+        "",
+        "，但部分更改存在冲突"
+      ]
+    },
+    {
+      "from": [
+        "",
+        ": ",
+        " of 100"
+      ],
+      "to": [
+        "",
+        "：",
+        " / 100"
+      ]
+    },
+    {
+      "from": [
+        "",
+        ": unavailable"
+      ],
+      "to": [
+        "",
+        "：不可用"
+      ]
+    },
+    {
+      "from": [
+        "A ",
+        " named \"",
+        "\" already exists at this location."
+      ],
+      "to": [
+        "此位置已存在",
+        "“",
+        "”。"
+      ]
+    },
+    {
+      "from": [
+        "A ",
+        " named \"",
+        "\" already exists in this location. Do you want to replace it?"
+      ],
+      "to": [
+        "此位置已存在",
+        "“",
+        "”。是否替换？"
+      ]
+    },
+    {
+      "from": [
+        "A ",
+        " named \"",
+        "\" already exists. Replace it?"
+      ],
+      "to": [
+        "已存在",
+        "“",
+        "”。是否替换？"
+      ]
+    },
+    {
+      "from": [
+        "AI agent could not be ",
+        ""
+      ],
+      "to": [
+        "AI 智能体无法",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "About ",
+        ""
+      ],
+      "to": [
+        "关于 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "About AI Extension: ",
+        ""
+      ],
+      "to": [
+        "关于 AI 插件：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Actions for ",
+        ""
+      ],
+      "to": [
+        "",
+        " 的操作"
+      ]
+    },
+    {
+      "from": [
+        "Actions for rule: ",
+        ""
+      ],
+      "to": [
+        "规则“",
+        "”的操作"
+      ]
+    },
+    {
+      "from": [
+        "Add ",
+        " and Open in Editor"
+      ],
+      "to": [
+        "添加 ",
+        " 并在编辑器中打开"
+      ]
+    },
+    {
+      "from": [
+        "Add ",
+        " to Extension"
+      ],
+      "to": [
+        "将 ",
+        " 添加到扩展"
+      ]
+    },
+    {
+      "from": [
+        "Add Alias for ",
+        ""
+      ],
+      "to": [
+        "为 ",
+        " 添加别名"
+      ]
+    },
+    {
+      "from": [
+        "Add website: ",
+        ""
+      ],
+      "to": [
+        "添加网站：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Added “",
+        "” to Vocabulary"
+      ],
+      "to": [
+        "已将“",
+        "”加入词汇表"
+      ]
+    },
+    {
+      "from": [
+        "Adding ",
+        "…"
+      ],
+      "to": [
+        "正在添加 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "Advanced ",
+        " settings"
+      ],
+      "to": [
+        "",
+        " 高级设置"
+      ]
+    },
+    {
+      "from": [
+        "Alias for ",
+        ""
+      ],
+      "to": [
+        "",
+        " 的别名"
+      ]
+    },
+    {
+      "from": [
+        "Also assigned to ",
+        ""
+      ],
+      "to": [
+        "也已分配给 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "An unexpected error occurred while resetting database ",
+        "."
+      ],
+      "to": [
+        "重置数据库 ",
+        " 时发生意外错误。"
+      ]
+    },
+    {
+      "from": [
+        "An unexpected error occurred while restoring database ",
+        "."
+      ],
+      "to": [
+        "恢复数据库 ",
+        " 时发生意外错误。"
+      ]
+    },
+    {
+      "from": [
+        "Application ",
+        ""
+      ],
+      "to": [
+        "应用 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Applied \"",
+        "\" hotkeys"
+      ],
+      "to": [
+        "已应用“",
+        "”快捷键"
+      ]
+    },
+    {
+      "from": [
+        "Archive ",
+        ""
+      ],
+      "to": [
+        "归档 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Are you sure you want to delete \"",
+        "\" from your computer?"
+      ],
+      "to": [
+        "确定要从电脑中删除“",
+        "”吗？"
+      ]
+    },
+    {
+      "from": [
+        "Are you sure you want to delete all custom keywords for ",
+        "? This cannot be undone."
+      ],
+      "to": [
+        "确定删除 ",
+        " 的所有自定义关键词吗？此操作无法撤销。"
+      ]
+    },
+    {
+      "from": [
+        "Are you sure you want to delete the \"",
+        "\" theme? This action cannot be undone."
+      ],
+      "to": [
+        "确定要删除“",
+        "”主题吗？此操作无法撤销。"
+      ]
+    },
+    {
+      "from": [
+        "Are you sure you want to move ",
+        " to the trash?"
+      ],
+      "to": [
+        "确定将 ",
+        " 移到废纸篓吗？"
+      ]
+    },
+    {
+      "from": [
+        "Are you sure you want to permanently erase all items in the ",
+        "?"
+      ],
+      "to": [
+        "确定永久删除 ",
+        " 中的所有项目吗？"
+      ]
+    },
+    {
+      "from": [
+        "Are you sure you want to quit ",
+        "?"
+      ],
+      "to": [
+        "确定退出 ",
+        " 吗？"
+      ]
+    },
+    {
+      "from": [
+        "Are you sure you want to quit all apps except ",
+        "?"
+      ],
+      "to": [
+        "确定退出除 ",
+        " 以外的所有应用吗？"
+      ]
+    },
+    {
+      "from": [
+        "Ask ",
+        ""
+      ],
+      "to": [
+        "询问 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Auto Quit disabled for ",
+        ""
+      ],
+      "to": [
+        "已为 ",
+        " 禁用自动退出"
+      ]
+    },
+    {
+      "from": [
+        "Auto Quit enabled for ",
+        ""
+      ],
+      "to": [
+        "已为 ",
+        " 启用自动退出"
+      ]
+    },
+    {
+      "from": [
+        "Auto-archive set to ",
+        ""
+      ],
+      "to": [
+        "自动归档已设为",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Benchmarks shared with ",
+        ""
+      ],
+      "to": [
+        "已与 ",
+        " 分享基准测试结果"
+      ]
+    },
+    {
+      "from": [
+        "Browser Extension is ",
+        ". Open diagnostics."
+      ],
+      "to": [
+        "浏览器扩展",
+        "。打开诊断。"
+      ]
+    },
+    {
+      "from": [
+        "Calendar: ",
+        ""
+      ],
+      "to": [
+        "日历：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Camera ",
+        ""
+      ],
+      "to": [
+        "相机 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Can be used with ",
+        ""
+      ],
+      "to": [
+        "可与",
+        "搭配使用"
+      ]
+    },
+    {
+      "from": [
+        "Can't move fullscreen window between ",
+        "s"
+      ],
+      "to": [
+        "无法在",
+        "之间移动全屏窗口"
+      ]
+    },
+    {
+      "from": [
+        "Cannot apply \"",
+        "\" layout"
+      ],
+      "to": [
+        "无法应用“",
+        "”布局"
+      ]
+    },
+    {
+      "from": [
+        "Cannot close desktop ",
+        ""
+      ],
+      "to": [
+        "无法关闭桌面 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Cannot focus ",
+        " app window"
+      ],
+      "to": [
+        "无法聚焦 ",
+        " 应用窗口"
+      ]
+    },
+    {
+      "from": [
+        "Cannot rename desktop ",
+        ""
+      ],
+      "to": [
+        "无法重命名桌面 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Cannot switch to ",
+        " space"
+      ],
+      "to": [
+        "无法切换到 ",
+        " 桌面空间"
+      ]
+    },
+    {
+      "from": [
+        "Captured ",
+        " memory dump",
+        ""
+      ],
+      "to": [
+        "已获取 ",
+        " 份内存转储",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Change Permissions · ",
+        ""
+      ],
+      "to": [
+        "更改权限 · ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Changed model to ",
+        ""
+      ],
+      "to": [
+        "已切换模型为 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Chat snoozed ",
+        ""
+      ],
+      "to": [
+        "聊天已设为稍后提醒：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Checks: ",
+        ""
+      ],
+      "to": [
+        "检查：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Choose ",
+        " Account Folder"
+      ],
+      "to": [
+        "选择 ",
+        " 账户文件夹"
+      ]
+    },
+    {
+      "from": [
+        "Choose ",
+        " Executable"
+      ],
+      "to": [
+        "选择 ",
+        " 可执行文件"
+      ]
+    },
+    {
+      "from": [
+        "Choose ",
+        ""
+      ],
+      "to": [
+        "选择 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Choose what the ",
+        " widget shows on the taskbar and in its flyout."
+      ],
+      "to": [
+        "选择 ",
+        " 小组件在任务栏及弹出面板中显示的内容。"
+      ]
+    },
+    {
+      "from": [
+        "Clear Hotkey for ",
+        ""
+      ],
+      "to": [
+        "清除 ",
+        " 的快捷键"
+      ]
+    },
+    {
+      "from": [
+        "Close ",
+        ""
+      ],
+      "to": [
+        "关闭 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Closed desktop ",
+        ""
+      ],
+      "to": [
+        "已关闭桌面 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Color preview: ",
+        ""
+      ],
+      "to": [
+        "颜色预览：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Command ",
+        ""
+      ],
+      "to": [
+        "命令 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Command description must be at least ",
+        " characters"
+      ],
+      "to": [
+        "命令描述至少需要 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Command description must be less than ",
+        " characters"
+      ],
+      "to": [
+        "命令描述必须少于 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Command subtitle must be at least ",
+        " characters"
+      ],
+      "to": [
+        "命令副标题至少需要 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Command subtitle must be less than ",
+        " characters"
+      ],
+      "to": [
+        "命令副标题必须少于 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Command title must be at least ",
+        " characters"
+      ],
+      "to": [
+        "命令标题至少需要 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Command title must be less than ",
+        " characters"
+      ],
+      "to": [
+        "命令标题必须少于 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Completed in ",
+        "ms"
+      ],
+      "to": [
+        "已完成，用时 ",
+        " 毫秒"
+      ]
+    },
+    {
+      "from": [
+        "Configure ",
+        ""
+      ],
+      "to": [
+        "配置 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Configure background refresh for ",
+        "."
+      ],
+      "to": [
+        "为 ",
+        " 配置后台刷新。"
+      ]
+    },
+    {
+      "from": [
+        "Configure custom instructions for ",
+        "."
+      ],
+      "to": [
+        "为 ",
+        " 配置自定义指令。"
+      ]
+    },
+    {
+      "from": [
+        "Configure the ",
+        " extension."
+      ],
+      "to": [
+        "配置 ",
+        " 扩展。"
+      ]
+    },
+    {
+      "from": [
+        "Connect ",
+        "?"
+      ],
+      "to": [
+        "连接 ",
+        "？"
+      ]
+    },
+    {
+      "from": [
+        "Connect your ",
+        " subscriptions, add API keys, custom providers, and local models."
+      ],
+      "to": [
+        "连接你的 ",
+        " 订阅，添加 API 密钥、自定义提供商和本地模型。"
+      ]
+    },
+    {
+      "from": [
+        "Connected as ",
+        ". "
+      ],
+      "to": [
+        "已以 ",
+        " 的身份连接。"
+      ]
+    },
+    {
+      "from": [
+        "Connection priority ",
+        ""
+      ],
+      "to": [
+        "连接优先级 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Content Search is off, but its index still uses ",
+        ". It is kept so that turning Content Search back on doesn’t re-index the contents of your files."
+      ],
+      "to": [
+        "内容搜索已关闭，但索引仍占用 ",
+        "。保留索引可在重新开启内容搜索时避免重新索引文件内容。"
+      ]
+    },
+    {
+      "from": [
+        "Copied ",
+        " to clipboard"
+      ],
+      "to": [
+        "已将 ",
+        " 复制到剪贴板"
+      ]
+    },
+    {
+      "from": [
+        "Copied ",
+        ""
+      ],
+      "to": [
+        "已复制 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Copy ",
+        ""
+      ],
+      "to": [
+        "复制 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Could not empty the ",
+        ""
+      ],
+      "to": [
+        "无法清空 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Couldn't ",
+        ""
+      ],
+      "to": [
+        "无法完成：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Couldn't load ",
+        " images"
+      ],
+      "to": [
+        "无法加载 ",
+        " 张图片"
+      ]
+    },
+    {
+      "from": [
+        "Couldn’t look up ",
+        ""
+      ],
+      "to": [
+        "无法查询 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Couldn’t refresh usage. Last updated ",
+        ""
+      ],
+      "to": [
+        "无法刷新用量。上次更新于 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Create New ",
+        "…"
+      ],
+      "to": [
+        "新建",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "Create: ",
+        ""
+      ],
+      "to": [
+        "创建：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Created team skill \"",
+        "\""
+      ],
+      "to": [
+        "已创建团队技能“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Credits renew on ",
+        ""
+      ],
+      "to": [
+        "额度将于 ",
+        " 续期"
+      ]
+    },
+    {
+      "from": [
+        "Current ",
+        ""
+      ],
+      "to": [
+        "当前",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Current • ",
+        ""
+      ],
+      "to": [
+        "当前 • ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Customize what Auto can run in every chat. ",
+        " rule",
+        " configured."
+      ],
+      "to": [
+        "自定义自动模式在各聊天中可执行的操作。已配置 ",
+        " 条规则",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "Debug Note ",
+        " - ",
+        " - ",
+        ""
+      ],
+      "to": [
+        "调试笔记 ",
+        " - ",
+        " - ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Default (",
+        ")"
+      ],
+      "to": [
+        "默认（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Delete ",
+        " \"",
+        "\""
+      ],
+      "to": [
+        "删除",
+        "“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete ",
+        " organization?"
+      ],
+      "to": [
+        "删除 ",
+        " 组织？"
+      ]
+    },
+    {
+      "from": [
+        "Delete ",
+        ""
+      ],
+      "to": [
+        "删除 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Delete Agent \"",
+        "\""
+      ],
+      "to": [
+        "删除智能体“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete Automation \"",
+        "\""
+      ],
+      "to": [
+        "删除自动化“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete Command \"",
+        "\""
+      ],
+      "to": [
+        "删除命令“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete Focus Category \"",
+        "\""
+      ],
+      "to": [
+        "删除专注分类“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete Quicklink \"",
+        "\""
+      ],
+      "to": [
+        "删除快捷链接“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete Skill \"",
+        "\""
+      ],
+      "to": [
+        "删除技能“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete Style \"",
+        "\""
+      ],
+      "to": [
+        "删除风格“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete \"",
+        "\" project?"
+      ],
+      "to": [
+        "删除“",
+        "”项目？"
+      ]
+    },
+    {
+      "from": [
+        "Delete \"",
+        "\" theme"
+      ],
+      "to": [
+        "删除“",
+        "”主题"
+      ]
+    },
+    {
+      "from": [
+        "Delete \"",
+        "\""
+      ],
+      "to": [
+        "删除“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Delete \"",
+        "\"?"
+      ],
+      "to": [
+        "删除“",
+        "”？"
+      ]
+    },
+    {
+      "from": [
+        "Delete webhook \"",
+        "\"?"
+      ],
+      "to": [
+        "删除 Webhook“",
+        "”？"
+      ]
+    },
+    {
+      "from": [
+        "Deleted ",
+        " • ",
+        ""
+      ],
+      "to": [
+        "删除时间：",
+        " • ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Deleted \"",
+        "\""
+      ],
+      "to": [
+        "已删除“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Description must be at least ",
+        " characters"
+      ],
+      "to": [
+        "描述至少需要 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Description must be less than ",
+        " characters"
+      ],
+      "to": [
+        "描述必须少于 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Desktop ",
+        ""
+      ],
+      "to": [
+        "桌面 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Detected virtual keyboards: ",
+        ""
+      ],
+      "to": [
+        "检测到的虚拟键盘：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Diagnostic Mode Enabled Until ",
+        ""
+      ],
+      "to": [
+        "诊断模式已开启，将持续至 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Disable ",
+        ""
+      ],
+      "to": [
+        "停用 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Do you want to join the ",
+        " event?"
+      ],
+      "to": [
+        "是否加入 ",
+        " 日程？"
+      ]
+    },
+    {
+      "from": [
+        "Downloading ",
+        "…"
+      ],
+      "to": [
+        "正在下载 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "Duplicate ",
+        ""
+      ],
+      "to": [
+        "复制 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Edit ",
+        ""
+      ],
+      "to": [
+        "编辑 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Edit Alias for ",
+        ": ",
+        ""
+      ],
+      "to": [
+        "编辑 ",
+        " 的别名：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Edit Alias: ",
+        ""
+      ],
+      "to": [
+        "编辑别名：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Edit Hotkey for ",
+        ""
+      ],
+      "to": [
+        "编辑 ",
+        " 的快捷键"
+      ]
+    },
+    {
+      "from": [
+        "Emptying the ",
+        "..."
+      ],
+      "to": [
+        "正在清空 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "Enable ",
+        ""
+      ],
+      "to": [
+        "启用 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Enable ",
+        "…"
+      ],
+      "to": [
+        "启用 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "Enable to connect to your ",
+        " subscription."
+      ],
+      "to": [
+        "启用以连接你的 ",
+        " 订阅。"
+      ]
+    },
+    {
+      "from": [
+        "Ends ",
+        ""
+      ],
+      "to": [
+        "",
+        " 结束"
+      ]
+    },
+    {
+      "from": [
+        "Enter a host like ",
+        "."
+      ],
+      "to": [
+        "输入主机地址，例如 ",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "Enter your ",
+        " API Key"
+      ],
+      "to": [
+        "输入你的 ",
+        " API 密钥"
+      ]
+    },
+    {
+      "from": [
+        "Export ",
+        ""
+      ],
+      "to": [
+        "导出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Export failed: ",
+        ""
+      ],
+      "to": [
+        "导出失败：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Exported ",
+        ""
+      ],
+      "to": [
+        "已导出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Extend Raycast with extensions from ",
+        "."
+      ],
+      "to": [
+        "使用 ",
+        " 的扩展增强 Raycast 功能。"
+      ]
+    },
+    {
+      "from": [
+        "Extension ",
+        ""
+      ],
+      "to": [
+        "扩展 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Extension build failed: ",
+        ""
+      ],
+      "to": [
+        "扩展构建失败：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Extension title must be at least ",
+        " characters"
+      ],
+      "to": [
+        "扩展标题至少需要 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Extension title must be less than ",
+        " characters"
+      ],
+      "to": [
+        "扩展标题必须少于 ",
+        " 个字符"
+      ]
+    },
+    {
+      "from": [
+        "Fading out in ",
+        " ms…"
+      ],
+      "to": [
+        "将在 ",
+        " 毫秒后淡出…"
+      ]
+    },
+    {
+      "from": [
+        "Failed ",
+        " AI Command"
+      ],
+      "to": [
+        "无法",
+        " AI 命令"
+      ]
+    },
+    {
+      "from": [
+        "Failed ",
+        " quicklink"
+      ],
+      "to": [
+        "无法",
+        "快捷链接"
+      ]
+    },
+    {
+      "from": [
+        "Failed force quitting ",
+        ""
+      ],
+      "to": [
+        "无法强制退出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed hiding ",
+        ""
+      ],
+      "to": [
+        "无法隐藏 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed quitting ",
+        ""
+      ],
+      "to": [
+        "无法退出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed restarting ",
+        ""
+      ],
+      "to": [
+        "无法重启 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to ",
+        " focus session"
+      ],
+      "to": [
+        "",
+        "专注时段失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to ",
+        " menu bar item"
+      ],
+      "to": [
+        "",
+        "菜单栏项目失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to ",
+        " organization"
+      ],
+      "to": [
+        "无法",
+        "组织"
+      ]
+    },
+    {
+      "from": [
+        "Failed to ",
+        " transcription"
+      ],
+      "to": [
+        "",
+        "转写内容失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to ",
+        " webhook"
+      ],
+      "to": [
+        "无法",
+        " Webhook"
+      ]
+    },
+    {
+      "from": [
+        "Failed to ",
+        ""
+      ],
+      "to": [
+        "",
+        "失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to Migrate From ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 迁移失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to copy ",
+        ""
+      ],
+      "to": [
+        "无法复制 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to export ",
+        ""
+      ],
+      "to": [
+        "无法导出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to initialize ",
+        " ",
+        ". This may be due to encryption key changes or file corruption. You'll need to fix the affected ",
+        " (",
+        ") to continue."
+      ],
+      "to": [
+        "",
+        " 个",
+        "初始化失败。这可能是加密密钥变化或文件损坏所致。请修复受影响的",
+        "（",
+        "）后继续。"
+      ]
+    },
+    {
+      "from": [
+        "Failed to move ",
+        ""
+      ],
+      "to": [
+        "无法移动 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to move down ",
+        ""
+      ],
+      "to": [
+        "无法下移 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to move up ",
+        ""
+      ],
+      "to": [
+        "无法上移 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to pin ",
+        ""
+      ],
+      "to": [
+        "无法置顶 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to quit ",
+        ""
+      ],
+      "to": [
+        "无法退出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to rename ",
+        ""
+      ],
+      "to": [
+        "无法重命名 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to run ",
+        ""
+      ],
+      "to": [
+        "无法运行 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to send to ",
+        ""
+      ],
+      "to": [
+        "发送到 ",
+        " 失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to serialize response for: ",
+        ""
+      ],
+      "to": [
+        "无法序列化以下内容的响应：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to toggle Auto Quit for ",
+        ""
+      ],
+      "to": [
+        "无法切换 ",
+        " 的自动退出设置"
+      ]
+    },
+    {
+      "from": [
+        "Failed to uninstall ",
+        ""
+      ],
+      "to": [
+        "无法卸载 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to unpin ",
+        ""
+      ],
+      "to": [
+        "无法取消置顶 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Failed to update to v",
+        ". Please try again."
+      ],
+      "to": [
+        "无法更新到 v",
+        "，请重试。"
+      ]
+    },
+    {
+      "from": [
+        "Failed: ",
+        ""
+      ],
+      "to": [
+        "失败：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Force quit ",
+        ""
+      ],
+      "to": [
+        "强制退出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Forget “",
+        "”?"
+      ],
+      "to": [
+        "忽略“",
+        "”？"
+      ]
+    },
+    {
+      "from": [
+        "Free Pro Trial Unlocked for ",
+        " ",
+        ""
+      ],
+      "to": [
+        "已解锁 ",
+        " ",
+        "免费 Pro 试用"
+      ]
+    },
+    {
+      "from": [
+        "From ",
+        ""
+      ],
+      "to": [
+        "来自 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Full path to the ",
+        " executable you want Raycast to use."
+      ],
+      "to": [
+        "希望 Raycast 使用的 ",
+        " 可执行文件的完整路径。"
+      ]
+    },
+    {
+      "from": [
+        "Go to ",
+        ""
+      ],
+      "to": [
+        "前往 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Go to page ",
+        ""
+      ],
+      "to": [
+        "前往第 ",
+        " 页"
+      ]
+    },
+    {
+      "from": [
+        "Grid Stress Test",
+        ""
+      ],
+      "to": [
+        "网格压力测试",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Hosts sandboxed commands may reach beyond the package registries allowed by default. ",
+        " allowed, ",
+        " denied."
+      ],
+      "to": [
+        "除默认允许的包注册表外，沙盒命令可访问的主机。",
+        " 个已允许，",
+        " 个已拒绝。"
+      ]
+    },
+    {
+      "from": [
+        "Hyper Key is ",
+        ". Open diagnostics."
+      ],
+      "to": [
+        "超级键",
+        "。打开诊断。"
+      ]
+    },
+    {
+      "from": [
+        "Import ",
+        " ",
+        ""
+      ],
+      "to": [
+        "导入 ",
+        " ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Import ",
+        " AI ",
+        ""
+      ],
+      "to": [
+        "导入 ",
+        " 个 AI ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Import ",
+        " Quicklink",
+        ""
+      ],
+      "to": [
+        "导入 ",
+        " 个快捷链接",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Import ",
+        " Snippet",
+        ""
+      ],
+      "to": [
+        "导入 ",
+        " 个文本片段",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Import failed: ",
+        ""
+      ],
+      "to": [
+        "导入失败：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Imported ",
+        " ",
+        ""
+      ],
+      "to": [
+        "已导入 ",
+        " ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Inherited (",
+        ")"
+      ],
+      "to": [
+        "继承的设置（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Install ",
+        ""
+      ],
+      "to": [
+        "安装 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Installed ",
+        " Themes"
+      ],
+      "to": [
+        "已安装的 ",
+        " 主题"
+      ]
+    },
+    {
+      "from": [
+        "Item ",
+        " but it is longer than before"
+      ],
+      "to": [
+        "条目 ",
+        "，但比之前更长"
+      ]
+    },
+    {
+      "from": [
+        "Item ",
+        ""
+      ],
+      "to": [
+        "条目 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Join ",
+        " Event"
+      ],
+      "to": [
+        "加入 ",
+        " 日程"
+      ]
+    },
+    {
+      "from": [
+        "Joined ",
+        ""
+      ],
+      "to": [
+        "已加入 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Jump to step: ",
+        ""
+      ],
+      "to": [
+        "跳转到步骤：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Keep ",
+        ""
+      ],
+      "to": [
+        "保留 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Last backup failed: ",
+        ""
+      ],
+      "to": [
+        "上次备份失败：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Last refresh: ",
+        ""
+      ],
+      "to": [
+        "上次刷新：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Leave the ",
+        " organization?"
+      ],
+      "to": [
+        "退出 ",
+        " 组织？"
+      ]
+    },
+    {
+      "from": [
+        "Left organization \"",
+        "\""
+      ],
+      "to": [
+        "已退出组织“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Legacy turns do not have durable run events · ",
+        ""
+      ],
+      "to": [
+        "旧版对话轮次没有持久化运行事件 · ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Logged into ",
+        ""
+      ],
+      "to": [
+        "已登录 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Looking at: ",
+        ""
+      ],
+      "to": [
+        "正在查看：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Manage ",
+        " commands."
+      ],
+      "to": [
+        "管理 ",
+        " 命令。"
+      ]
+    },
+    {
+      "from": [
+        "Manage in ",
+        " Console"
+      ],
+      "to": [
+        "在 ",
+        " 控制台中管理"
+      ]
+    },
+    {
+      "from": [
+        "Message ",
+        ""
+      ],
+      "to": [
+        "向 ",
+        " 发送消息"
+      ]
+    },
+    {
+      "from": [
+        "Migrate from ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 迁移"
+      ]
+    },
+    {
+      "from": [
+        "Migration From ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 迁移"
+      ]
+    },
+    {
+      "from": [
+        "Migration failed: ",
+        ""
+      ],
+      "to": [
+        "迁移失败：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Model tool arguments are not valid JSON: ",
+        ""
+      ],
+      "to": [
+        "模型的工具参数不是有效的 JSON：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Most Injected: ",
+        ""
+      ],
+      "to": [
+        "最常插入：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Most Used: ",
+        ""
+      ],
+      "to": [
+        "最常使用：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Move to ",
+        ""
+      ],
+      "to": [
+        "移到 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Move to ",
+        "…"
+      ],
+      "to": [
+        "移至 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "Moved ",
+        ""
+      ],
+      "to": [
+        "已移动 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Moved down ",
+        ""
+      ],
+      "to": [
+        "已下移 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Moved up ",
+        ""
+      ],
+      "to": [
+        "已上移 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "New ",
+        "…"
+      ],
+      "to": [
+        "新建 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "New Chat in ",
+        ""
+      ],
+      "to": [
+        "在 ",
+        " 中新建聊天"
+      ]
+    },
+    {
+      "from": [
+        "New Thread with ",
+        ""
+      ],
+      "to": [
+        "与 ",
+        " 新建对话"
+      ]
+    },
+    {
+      "from": [
+        "No ",
+        " ",
+        " found"
+      ],
+      "to": [
+        "未找到",
+        "",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "No ",
+        " display found"
+      ],
+      "to": [
+        "未找到 ",
+        " 显示器"
+      ]
+    },
+    {
+      "from": [
+        "No ",
+        " space found"
+      ],
+      "to": [
+        "未找到 ",
+        " 桌面空间"
+      ]
+    },
+    {
+      "from": [
+        "No accessible menu items found for ",
+        "."
+      ],
+      "to": [
+        "未找到 ",
+        " 的可访问菜单项目。"
+      ]
+    },
+    {
+      "from": [
+        "No flight found for ",
+        ""
+      ],
+      "to": [
+        "未找到 ",
+        " 的航班"
+      ]
+    },
+    {
+      "from": [
+        "No flight information is available for ",
+        "."
+      ],
+      "to": [
+        "暂无 ",
+        " 的航班信息。"
+      ]
+    },
+    {
+      "from": [
+        "No other ",
+        " windows"
+      ],
+      "to": [
+        "没有其他 ",
+        " 窗口"
+      ]
+    },
+    {
+      "from": [
+        "No transcription to ",
+        ""
+      ],
+      "to": [
+        "没有可供",
+        "的转写内容"
+      ]
+    },
+    {
+      "from": [
+        "Notifications are turned off in ",
+        "."
+      ],
+      "to": [
+        "",
+        " 中的通知已关闭。"
+      ]
+    },
+    {
+      "from": [
+        "OAuth authorization failed: ",
+        ""
+      ],
+      "to": [
+        "OAuth 授权失败：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Open ",
+        ""
+      ],
+      "to": [
+        "打开 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Open ",
+        ", the isolated worktree this agent works in"
+      ],
+      "to": [
+        "打开 ",
+        "，此智能体使用的独立工作树"
+      ]
+    },
+    {
+      "from": [
+        "Open Popover Level ",
+        ""
+      ],
+      "to": [
+        "打开第 ",
+        " 层浮层"
+      ]
+    },
+    {
+      "from": [
+        "Open actions for ",
+        ""
+      ],
+      "to": [
+        "打开 ",
+        " 的操作菜单"
+      ]
+    },
+    {
+      "from": [
+        "Open in ",
+        ""
+      ],
+      "to": [
+        "在 ",
+        " 中打开"
+      ]
+    },
+    {
+      "from": [
+        "Open the ",
+        " page in the Raycast manual"
+      ],
+      "to": [
+        "打开 Raycast 手册中的 ",
+        " 页面"
+      ]
+    },
+    {
+      "from": [
+        "Opened ",
+        " • ",
+        ""
+      ],
+      "to": [
+        "打开时间：",
+        " • ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Pairing code ",
+        ""
+      ],
+      "to": [
+        "配对码 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Pin ",
+        ""
+      ],
+      "to": [
+        "置顶 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Pinned ",
+        ""
+      ],
+      "to": [
+        "已置顶 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Please enable ",
+        " permissions to continue."
+      ],
+      "to": [
+        "请开启 ",
+        " 权限以继续。"
+      ]
+    },
+    {
+      "from": [
+        "Please grant ",
+        " access in System Settings"
+      ],
+      "to": [
+        "请在系统设置中授予 ",
+        " 访问权限"
+      ]
+    },
+    {
+      "from": [
+        "Press ",
+        " to delete"
+      ],
+      "to": [
+        "按 ",
+        " 删除"
+      ]
+    },
+    {
+      "from": [
+        "Pressing ",
+        " will trigger the left ",
+        " modifier keys."
+      ],
+      "to": [
+        "按下 ",
+        " 将触发左侧 ",
+        " 修饰键。"
+      ]
+    },
+    {
+      "from": [
+        "Primary",
+        ""
+      ],
+      "to": [
+        "主要",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Priority ",
+        ""
+      ],
+      "to": [
+        "优先级 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Pull Request #",
+        ""
+      ],
+      "to": [
+        "拉取请求 #",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Pull requests: ",
+        ""
+      ],
+      "to": [
+        "拉取请求：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Quicklink ",
+        ""
+      ],
+      "to": [
+        "快捷链接 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Quit ",
+        ""
+      ],
+      "to": [
+        "退出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Quit All Except ",
+        ""
+      ],
+      "to": [
+        "退出除 ",
+        " 以外的所有应用"
+      ]
+    },
+    {
+      "from": [
+        "Quit Raycast (",
+        ")"
+      ],
+      "to": [
+        "退出 Raycast（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Raycast can’t read ",
+        ", even though macOS reports ",
+        " access as granted."
+      ],
+      "to": [
+        "Raycast 无法读取 ",
+        "，尽管 macOS 显示已授予 ",
+        " 访问权限。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast can’t read ",
+        ", so its screenshots are not being indexed."
+      ],
+      "to": [
+        "Raycast 无法读取 ",
+        "，因此未为其中的截图建立索引。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast created ",
+        " (",
+        ") because the existing ",
+        " missing. A backup of your previous data is available."
+      ],
+      "to": [
+        "Raycast 已创建",
+        "（",
+        "），因为原有",
+        "缺失。之前的数据有备份可用。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast doesn’t have ",
+        " access, so screenshots in ",
+        " are not being indexed."
+      ],
+      "to": [
+        "Raycast 没有 ",
+        " 访问权限，因此未为 ",
+        " 中的截图建立索引。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast needs ",
+        " permission to paste files."
+      ],
+      "to": [
+        "Raycast 需要 ",
+        " 权限才能粘贴文件。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast needs ",
+        " to perform this action."
+      ],
+      "to": [
+        "Raycast 需要",
+        "才能执行此操作。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast v",
+        " is available."
+      ],
+      "to": [
+        "Raycast v",
+        " 已推出。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast v",
+        " is the latest version."
+      ],
+      "to": [
+        "Raycast v",
+        " 是最新版本。"
+      ]
+    },
+    {
+      "from": [
+        "Reached max depth (",
+        ")."
+      ],
+      "to": [
+        "已达到最大深度（",
+        "）。"
+      ]
+    },
+    {
+      "from": [
+        "Recording time remaining: ",
+        ""
+      ],
+      "to": [
+        "剩余录音时间：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Remove ",
+        " from ",
+        " domains"
+      ],
+      "to": [
+        "将 ",
+        " 从",
+        "域名中移除"
+      ]
+    },
+    {
+      "from": [
+        "Remove ",
+        " from allow list"
+      ],
+      "to": [
+        "从允许列表中移除 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Remove ",
+        " suggestion"
+      ],
+      "to": [
+        "移除建议：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Remove ",
+        ""
+      ],
+      "to": [
+        "移除 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Remove ",
+        "?"
+      ],
+      "to": [
+        "移除 ",
+        "？"
+      ]
+    },
+    {
+      "from": [
+        "Remove \"",
+        "\" from Store"
+      ],
+      "to": [
+        "从商店移除“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Remove from ",
+        " domains"
+      ],
+      "to": [
+        "从",
+        "域名中移除"
+      ]
+    },
+    {
+      "from": [
+        "Remove from ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 中移除"
+      ]
+    },
+    {
+      "from": [
+        "Removed member from organization \"",
+        "\""
+      ],
+      "to": [
+        "已从组织“",
+        "”移除成员"
+      ]
+    },
+    {
+      "from": [
+        "Renamed desktop ",
+        " to \"",
+        "\""
+      ],
+      "to": [
+        "已将桌面 ",
+        " 重命名为“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Renamed desktop ",
+        " to default"
+      ],
+      "to": [
+        "已将桌面 ",
+        " 恢复为默认名称"
+      ]
+    },
+    {
+      "from": [
+        "Renamed desktop to \"",
+        "\""
+      ],
+      "to": [
+        "已将桌面重命名为“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Renamed to ",
+        ""
+      ],
+      "to": [
+        "已重命名为 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Report ",
+        ""
+      ],
+      "to": [
+        "报告 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Reported ",
+        " memory points, ",
+        " MB total"
+      ],
+      "to": [
+        "已记录 ",
+        " 个内存采样点，共 ",
+        " MB"
+      ]
+    },
+    {
+      "from": [
+        "Request to run ",
+        ""
+      ],
+      "to": [
+        "请求运行 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Requesting ",
+        " access..."
+      ],
+      "to": [
+        "正在请求 ",
+        " 访问权限…"
+      ]
+    },
+    {
+      "from": [
+        "Reset ",
+        ""
+      ],
+      "to": [
+        "重置 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Reset invite for organization ",
+        "?"
+      ],
+      "to": [
+        "重置组织 ",
+        " 的邀请？"
+      ]
+    },
+    {
+      "from": [
+        "Resets ",
+        ""
+      ],
+      "to": [
+        "",
+        " 重置"
+      ]
+    },
+    {
+      "from": [
+        "Restarted ",
+        ""
+      ],
+      "to": [
+        "已重启 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Results (",
+        " item",
+        ")"
+      ],
+      "to": [
+        "结果（",
+        " 个项目",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Results (",
+        ")"
+      ],
+      "to": [
+        "结果（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Run a command in ",
+        ""
+      ],
+      "to": [
+        "在 ",
+        " 中运行命令"
+      ]
+    },
+    {
+      "from": [
+        "Running \"",
+        "\"..."
+      ],
+      "to": [
+        "正在运行“",
+        "”…"
+      ]
+    },
+    {
+      "from": [
+        "Sandbox denied ",
+        " access to ",
+        "."
+      ],
+      "to": [
+        "沙盒已阻止 ",
+        " 访问 ",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "Script Command ",
+        ""
+      ],
+      "to": [
+        "脚本命令 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Search ",
+        ""
+      ],
+      "to": [
+        "搜索 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Search Emoji & Symbols",
+        ""
+      ],
+      "to": [
+        "搜索表情与符号",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Search Menu Bar Items is disabled for ",
+        "."
+      ],
+      "to": [
+        "已为 ",
+        " 禁用菜单栏项目搜索。"
+      ]
+    },
+    {
+      "from": [
+        "Search matched in ",
+        ""
+      ],
+      "to": [
+        "在 ",
+        " 中找到匹配结果"
+      ]
+    },
+    {
+      "from": [
+        "Secondary",
+        ""
+      ],
+      "to": [
+        "次要",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Security: ",
+        ""
+      ],
+      "to": [
+        "安全方式：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Sent the file ",
+        " (",
+        ")"
+      ],
+      "to": [
+        "已发送文件 ",
+        "（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Set Volume to ",
+        "%"
+      ],
+      "to": [
+        "将音量设为 ",
+        "%"
+      ]
+    },
+    {
+      "from": [
+        "Set as ",
+        " Theme"
+      ],
+      "to": [
+        "设为 ",
+        " 主题"
+      ]
+    },
+    {
+      "from": [
+        "Set as ",
+        ""
+      ],
+      "to": [
+        "设为 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Set as Current (Forced ",
+        ")"
+      ],
+      "to": [
+        "设为当前主题（强制 ",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Settings Catalog",
+        ""
+      ],
+      "to": [
+        "设置目录",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Settings for ",
+        ""
+      ],
+      "to": [
+        "",
+        " 的设置"
+      ]
+    },
+    {
+      "from": [
+        "Settings: ",
+        " ",
+        ""
+      ],
+      "to": [
+        "设置：",
+        " ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Share this quicklink with ",
+        "?"
+      ],
+      "to": [
+        "与 ",
+        " 共享此快捷链接？"
+      ]
+    },
+    {
+      "from": [
+        "Share this snippet with ",
+        "?"
+      ],
+      "to": [
+        "与 ",
+        " 共享此文本片段？"
+      ]
+    },
+    {
+      "from": [
+        "Shared \"",
+        "\" with \"",
+        "\""
+      ],
+      "to": [
+        "已分享“",
+        "”，接收方为“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Shortcut conflicts with ",
+        ""
+      ],
+      "to": [
+        "快捷键与 ",
+        " 冲突"
+      ]
+    },
+    {
+      "from": [
+        "Show ",
+        " more ",
+        ""
+      ],
+      "to": [
+        "再显示 ",
+        " ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Sign In to ",
+        ""
+      ],
+      "to": [
+        "登录 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Sign in to ",
+        " again to continue."
+      ],
+      "to": [
+        "请重新登录 ",
+        " 以继续。"
+      ]
+    },
+    {
+      "from": [
+        "Sign in to ",
+        " again, then send your message again."
+      ],
+      "to": [
+        "请重新登录 ",
+        "，然后重新发送消息。"
+      ]
+    },
+    {
+      "from": [
+        "Sign in to ",
+        " transcription"
+      ],
+      "to": [
+        "请登录以",
+        "转写内容"
+      ]
+    },
+    {
+      "from": [
+        "Sign in with ",
+        ""
+      ],
+      "to": [
+        "使用 ",
+        " 登录"
+      ]
+    },
+    {
+      "from": [
+        "Sign out of ",
+        "?"
+      ],
+      "to": [
+        "退出 ",
+        "？"
+      ]
+    },
+    {
+      "from": [
+        "Signed out of ",
+        ""
+      ],
+      "to": [
+        "已退出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Skipped ",
+        " already existing"
+      ],
+      "to": [
+        "已跳过 ",
+        " 个现有项目"
+      ]
+    },
+    {
+      "from": [
+        "Snapshot parent and journal link disagree · ",
+        ""
+      ],
+      "to": [
+        "快照的父级与日志链接不一致 · ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Stop ",
+        ""
+      ],
+      "to": [
+        "停止 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Subtitle ",
+        "  but it is longer than before"
+      ],
+      "to": [
+        "副标题 ",
+        "，但比之前更长"
+      ]
+    },
+    {
+      "from": [
+        "Subtitle ",
+        ""
+      ],
+      "to": [
+        "副标题 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Switch to ",
+        ""
+      ],
+      "to": [
+        "切换到 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Switch to a model with vision to include ",
+        "."
+      ],
+      "to": [
+        "切换到支持视觉的模型以使用 ",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "Switched to ",
+        ""
+      ],
+      "to": [
+        "已切换到 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "The config folder containing the ",
+        " login you want to use."
+      ],
+      "to": [
+        "包含你要使用的 ",
+        " 登录信息的配置文件夹。"
+      ]
+    },
+    {
+      "from": [
+        "The extension \"",
+        "\" already exists locally."
+      ],
+      "to": [
+        "本地已存在扩展“",
+        "”。"
+      ]
+    },
+    {
+      "from": [
+        "The model answered without ",
+        "."
+      ],
+      "to": [
+        "模型未使用 ",
+        " 作答。"
+      ]
+    },
+    {
+      "from": [
+        "The retained run journal could not be read · ",
+        ""
+      ],
+      "to": [
+        "无法读取保留的运行日志 · ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "They're kept in the stash \"",
+        "\"."
+      ],
+      "to": [
+        "这些更改保存在暂存记录“",
+        "”中。"
+      ]
+    },
+    {
+      "from": [
+        "This frees ",
+        ". If you turn Content Search back on, the contents of your files will be indexed again from scratch."
+      ],
+      "to": [
+        "此操作将释放 ",
+        "。重新开启内容搜索时，需要重新为文件内容建立索引。"
+      ]
+    },
+    {
+      "from": [
+        "This is nested popover level ",
+        ". Hover the trigger button to validate tooltip placement in nested portal windows."
+      ],
+      "to": [
+        "这是第 ",
+        " 层嵌套浮层。将鼠标悬停在触发按钮上，验证嵌套 Portal 窗口中的提示位置。"
+      ]
+    },
+    {
+      "from": [
+        "This will import your vocabulary and hotkeys from ",
+        " into Raycast Dictation.\n\nRaycast uses the same hotkey for both push to talk and toggle to talk."
+      ],
+      "to": [
+        "这将从 ",
+        " 导入词汇表和快捷键到 Raycast 听写。\n\nRaycast 使用同一个快捷键进行按住说话和切换说话。"
+      ]
+    },
+    {
+      "from": [
+        "Thought for ",
+        ""
+      ],
+      "to": [
+        "思考了 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Time difference from ",
+        ""
+      ],
+      "to": [
+        "与 ",
+        " 的时差"
+      ]
+    },
+    {
+      "from": [
+        "To confirm, type \"",
+        "\" below."
+      ],
+      "to": [
+        "请在下方输入“",
+        "”以确认。"
+      ]
+    },
+    {
+      "from": [
+        "To export your settings and data, please enter a password to encrypt your rayconfig file. Your password must be a minimum of ",
+        " characters."
+      ],
+      "to": [
+        "要导出设置与数据，请输入用于加密 rayconfig 文件的密码。密码至少需要 ",
+        " 个字符。"
+      ]
+    },
+    {
+      "from": [
+        "Tomorrow at ",
+        ""
+      ],
+      "to": [
+        "明天 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Tools that run without approval in every chat. ",
+        " currently allowed."
+      ],
+      "to": [
+        "在所有对话中无需批准即可运行的工具。当前已允许 ",
+        " 个。"
+      ]
+    },
+    {
+      "from": [
+        "Tooltip for Popover Level ",
+        ""
+      ],
+      "to": [
+        "第 ",
+        " 层浮层的提示"
+      ]
+    },
+    {
+      "from": [
+        "Trial credits expire on ",
+        ""
+      ],
+      "to": [
+        "试用额度将于 ",
+        " 到期"
+      ]
+    },
+    {
+      "from": [
+        "Trial scenario: ",
+        ""
+      ],
+      "to": [
+        "试用场景：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Trial · ends ",
+        ""
+      ],
+      "to": [
+        "试用 · ",
+        " 结束"
+      ]
+    },
+    {
+      "from": [
+        "Trigger ",
+        ""
+      ],
+      "to": [
+        "触发 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Turn ",
+        ""
+      ],
+      "to": [
+        "第 ",
+        " 轮"
+      ]
+    },
+    {
+      "from": [
+        "Unable to add ",
+        ""
+      ],
+      "to": [
+        "无法添加 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Unable to quit all applications",
+        ""
+      ],
+      "to": [
+        "无法退出所有应用",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Uninstall ",
+        ""
+      ],
+      "to": [
+        "卸载 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Uninstall MCP Server \"",
+        "\""
+      ],
+      "to": [
+        "卸载 MCP 服务器“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Uninstall \"",
+        "\" extension"
+      ],
+      "to": [
+        "卸载“",
+        "”扩展"
+      ]
+    },
+    {
+      "from": [
+        "Uninstalled ",
+        ""
+      ],
+      "to": [
+        "已卸载 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Uninstalling ",
+        " while it is running can leave it in a broken state. Quit it before removing its files."
+      ],
+      "to": [
+        "在 ",
+        " 运行时卸载可能导致应用损坏。请先退出，再移除其文件。"
+      ]
+    },
+    {
+      "from": [
+        "Unloading \"",
+        "\"…"
+      ],
+      "to": [
+        "正在卸载运行中的“",
+        "”…"
+      ]
+    },
+    {
+      "from": [
+        "Unpin ",
+        ""
+      ],
+      "to": [
+        "取消置顶 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Unpinned ",
+        ""
+      ],
+      "to": [
+        "已取消置顶 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Updated \"",
+        "\""
+      ],
+      "to": [
+        "已更新“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "Upgrade to ",
+        ""
+      ],
+      "to": [
+        "升级到 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Use ",
+        ""
+      ],
+      "to": [
+        "使用 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Using default duration (",
+        ")"
+      ],
+      "to": [
+        "使用默认时长（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Warning: deleting this agent will remove it for all users of ",
+        "."
+      ],
+      "to": [
+        "警告：删除此智能体后，",
+        " 的所有用户都将无法使用它。"
+      ]
+    },
+    {
+      "from": [
+        "Warning: deleting this command will remove it for all users of ",
+        "."
+      ],
+      "to": [
+        "警告：删除此命令后，",
+        " 的所有用户都将无法使用它。"
+      ]
+    },
+    {
+      "from": [
+        "Warning: deleting this quicklink will remove it for all users of ",
+        "."
+      ],
+      "to": [
+        "警告：删除此快捷链接后，",
+        " 的所有用户都将无法使用它。"
+      ]
+    },
+    {
+      "from": [
+        "Warning: deleting this skill will remove it for all users of ",
+        "."
+      ],
+      "to": [
+        "警告：删除此技能后，",
+        " 的所有用户都将无法使用它。"
+      ]
+    },
+    {
+      "from": [
+        "Warning: deleting this snippet will remove it for all users of ",
+        "."
+      ],
+      "to": [
+        "警告：删除此文本片段后，",
+        " 的所有用户都将无法使用它。"
+      ]
+    },
+    {
+      "from": [
+        "Warning: deleting this style will remove it for all users of ",
+        "."
+      ],
+      "to": [
+        "警告：删除此风格后，",
+        " 的所有用户都将无法使用它。"
+      ]
+    },
+    {
+      "from": [
+        "What does the ",
+        " do?"
+      ],
+      "to": [
+        "",
+        " 有什么功能？"
+      ]
+    },
+    {
+      "from": [
+        "Why ",
+        " was recommended"
+      ],
+      "to": [
+        "推荐 ",
+        " 的原因"
+      ]
+    },
+    {
+      "from": [
+        "Window Action ",
+        ""
+      ],
+      "to": [
+        "窗口操作 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Window resized to ",
+        ""
+      ],
+      "to": [
+        "窗口大小已调整为 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "You can now try Pro features like AI, Dictation, Cloud Sync, Theme Studio, Translator, and more until ",
+        "."
+      ],
+      "to": [
+        "现在可试用 AI、听写、云同步、主题工作室、翻译器等 Pro 功能，直至 ",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "You need to be part of an organization to ",
+        " a webhook."
+      ],
+      "to": [
+        "你需要加入组织才能",
+        " Webhook。"
+      ]
+    },
+    {
+      "from": [
+        "Your ",
+        " ",
+        " created with a newer version of Raycast. This can happen after downgrading or switching between versions.\n\nYou'll need to fix the affected ",
+        " (",
+        ") to continue."
+      ],
+      "to": [
+        "你的",
+        "",
+        "由更高版本的 Raycast 创建。这可能发生在降级或切换版本之后。\n\n请修复受影响的",
+        "（",
+        "）后继续。"
+      ]
+    },
+    {
+      "from": [
+        "Zoomed to ",
+        "%"
+      ],
+      "to": [
+        "已缩放至 ",
+        "%"
+      ]
+    },
+    {
+      "from": [
+        "\"",
+        "\" has been queued to run"
+      ],
+      "to": [
+        "“",
+        "”已加入运行队列"
+      ]
+    },
+    {
+      "from": [
+        "\"",
+        "\" has been unloaded"
+      ],
+      "to": [
+        "“",
+        "”已停止加载"
+      ]
+    },
+    {
+      "from": [
+        "\"",
+        "\" layout partially applied"
+      ],
+      "to": [
+        "已部分应用“",
+        "”布局"
+      ]
+    },
+    {
+      "from": [
+        "at ",
+        ""
+      ],
+      "to": [
+        "时间：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "“",
+        "” is already in Vocabulary"
+      ],
+      "to": [
+        "“",
+        "”已在词汇表中"
+      ]
+    },
+    {
+      "from": [
+        "“",
+        "” is already in your vocabulary."
+      ],
+      "to": [
+        "“",
+        "”已在你的词汇表中。"
+      ]
+    },
+    {
+      "from": [
+        "“",
+        "” on all keyboard layouts"
+      ],
+      "to": [
+        "所有键盘布局上的“",
+        "”"
+      ]
+    },
+    {
+      "from": [
+        "⚠ backoff: ",
+        ""
+      ],
+      "to": [
+        "⚠ 退避等待：",
+        ""
+      ]
+    }
+  ],
+  "extended": [
+    {
+      "from": [
+        " from ",
+        ""
+      ],
+      "to": [
+        " 来自 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        " · ",
+        " left"
+      ],
+      "to": [
+        " · 剩余 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " ",
+        " configured."
+      ],
+      "to": [
+        "已配置 ",
+        " ",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " ",
+        " imported",
+        ""
+      ],
+      "to": [
+        "已导入 ",
+        " ",
+        "",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (Auto)"
+      ],
+      "to": [
+        "",
+        "（自动）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " (part ",
+        " of ",
+        ")"
+      ],
+      "to": [
+        "",
+        "（第 ",
+        " 部分，共 ",
+        " 部分）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " API Key (",
+        ")"
+      ],
+      "to": [
+        "",
+        " API 密钥（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " API Key"
+      ],
+      "to": [
+        "",
+        " API 密钥"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " AQI estimate"
+      ],
+      "to": [
+        "",
+        " AQI 估算"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Alias"
+      ],
+      "to": [
+        "",
+        " 别名"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Commands can upload any file they can read to these destinations."
+      ],
+      "to": [
+        "",
+        " 命令可将它能读取的任意文件上传到这些目标位置。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Hotkey"
+      ],
+      "to": [
+        "",
+        " 快捷键"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Reading"
+      ],
+      "to": [
+        "",
+        " 阅读"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Removing it deletes them."
+      ],
+      "to": [
+        "",
+        " 移除后将删除它们。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " Terminals"
+      ],
+      "to": [
+        "",
+        " 个终端"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " action failed"
+      ],
+      "to": [
+        "",
+        " 操作失败"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " background commands stopped"
+      ],
+      "to": [
+        "已停止 ",
+        " 个后台命令"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " disagrees"
+      ],
+      "to": [
+        "",
+        " 不同意"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " earlier events"
+      ],
+      "to": [
+        "更早的 ",
+        " 个事件"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " files"
+      ],
+      "to": [
+        "",
+        " 个文件"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " finding"
+      ],
+      "to": [
+        "正在查找 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " free"
+      ],
+      "to": [
+        "",
+        " 免费"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " has ",
+        " members. Teams this size usually add these."
+      ],
+      "to": [
+        "",
+        " 有 ",
+        " 名成员。这种规模的团队通常会添加以下内容。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " has been disabled by one of your organizations"
+      ],
+      "to": [
+        "",
+        " 已被你所属的某个组织禁用"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " in progress"
+      ],
+      "to": [
+        "",
+        " 进行中"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " installed ",
+        " ",
+        ""
+      ],
+      "to": [
+        "",
+        " 已安装 ",
+        " ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " is connected"
+      ],
+      "to": [
+        "",
+        " 已连接"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " is open, but this is the price at ",
+        "."
+      ],
+      "to": [
+        "",
+        " 已开盘，但这是 ",
+        " 的价格。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " kept."
+      ],
+      "to": [
+        "已保留 ",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " limits"
+      ],
+      "to": [
+        "",
+        " 限制"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " moved to position ",
+        " of ",
+        ""
+      ],
+      "to": [
+        "",
+        " 已移至第 ",
+        " 项，共 ",
+        " 项"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " on disk"
+      ],
+      "to": [
+        "磁盘占用 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " response"
+      ],
+      "to": [
+        "",
+        " 响应"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " running ",
+        ": ",
+        ""
+      ],
+      "to": [
+        "",
+        " 正在运行 ",
+        "：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " selected"
+      ],
+      "to": [
+        "已选择 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " to ",
+        ""
+      ],
+      "to": [
+        "",
+        " 至 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " trend"
+      ],
+      "to": [
+        "",
+        " 趋势"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " unavailable"
+      ],
+      "to": [
+        "",
+        " 不可用"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " unresolved comments"
+      ],
+      "to": [
+        "",
+        " 条未解决的评论"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " volume"
+      ],
+      "to": [
+        "",
+        " 音量"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " · ",
+        " on disk"
+      ],
+      "to": [
+        "",
+        " · 磁盘占用 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "",
+        " · ",
+        " unresolved"
+      ],
+      "to": [
+        "",
+        " · ",
+        " 条未解决"
+      ]
+    },
+    {
+      "from": [
+        "",
+        " · Card ending in ",
+        ""
+      ],
+      "to": [
+        "",
+        " · 尾号 ",
+        " 的卡片"
+      ]
+    },
+    {
+      "from": [
+        "",
+        "'s close"
+      ],
+      "to": [
+        "",
+        " 的快捷指令"
+      ]
+    },
+    {
+      "from": [
+        "",
+        ", but Could Not Apply"
+      ],
+      "to": [
+        "",
+        "，但未能应用"
+      ]
+    },
+    {
+      "from": [
+        "",
+        ", press Enter to make it the main display"
+      ],
+      "to": [
+        "",
+        "，按 Enter 将其设为主显示器"
+      ]
+    },
+    {
+      "from": [
+        "API Key (",
+        ")"
+      ],
+      "to": [
+        "API 密钥（",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Add ",
+        " to Memory"
+      ],
+      "to": [
+        "将 ",
+        " 添加到记忆"
+      ]
+    },
+    {
+      "from": [
+        "Add ",
+        ""
+      ],
+      "to": [
+        "添加 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Add to ",
+        ""
+      ],
+      "to": [
+        "添加到 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Added ",
+        " ",
+        ""
+      ],
+      "to": [
+        "已添加 ",
+        " ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Added ",
+        ""
+      ],
+      "to": [
+        "已添加 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Added to ",
+        ""
+      ],
+      "to": [
+        "已添加到 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "After ",
+        " seconds"
+      ],
+      "to": [
+        "",
+        " 秒后"
+      ]
+    },
+    {
+      "from": [
+        "Air quality: ",
+        " AQI, ",
+        ""
+      ],
+      "to": [
+        "空气质量：",
+        " AQI，",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Air quality: ",
+        " European AQI, ",
+        ""
+      ],
+      "to": [
+        "空气质量：",
+        " 欧洲 AQI，",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "All ",
+        " free words used"
+      ],
+      "to": [
+        "已使用全部 ",
+        " 个免费词"
+      ]
+    },
+    {
+      "from": [
+        "Allow “",
+        "” to use Raycast?"
+      ],
+      "to": [
+        "允许“",
+        "”使用 Raycast？"
+      ]
+    },
+    {
+      "from": [
+        "Approved by ",
+        ""
+      ],
+      "to": [
+        "已由 ",
+        " 批准"
+      ]
+    },
+    {
+      "from": [
+        "Armed: ",
+        "",
+        ""
+      ],
+      "to": [
+        "已激活：",
+        "",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "At ",
+        ""
+      ],
+      "to": [
+        "位于 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Can't merge #",
+        " yet"
+      ],
+      "to": [
+        "暂时无法合并 #",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Changes in ",
+        ""
+      ],
+      "to": [
+        "",
+        " 中的更改"
+      ]
+    },
+    {
+      "from": [
+        "Chat ",
+        " could not be applied"
+      ],
+      "to": [
+        "无法应用聊天 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Choose what the ",
+        " widget shows on the taskbar",
+        "."
+      ],
+      "to": [
+        "选择 ",
+        " 扩展在任务栏上的显示内容",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "Close on ",
+        ""
+      ],
+      "to": [
+        "关闭 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Code ",
+        ""
+      ],
+      "to": [
+        "代码 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Code expires in ",
+        ""
+      ],
+      "to": [
+        "代码将在 ",
+        " 后过期"
+      ]
+    },
+    {
+      "from": [
+        "Connect ",
+        ""
+      ],
+      "to": [
+        "连接 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Connected ",
+        ""
+      ],
+      "to": [
+        "已连接 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Connecting ",
+        "…"
+      ],
+      "to": [
+        "正在连接 ",
+        "…"
+      ]
+    },
+    {
+      "from": [
+        "Copied ",
+        " log files to clipboard"
+      ],
+      "to": [
+        "已将 ",
+        " 个日志文件复制到剪贴板"
+      ]
+    },
+    {
+      "from": [
+        "Copied invite link for ",
+        ""
+      ],
+      "to": [
+        "已复制 ",
+        " 的邀请链接"
+      ]
+    },
+    {
+      "from": [
+        "Copy Prompt: ",
+        ""
+      ],
+      "to": [
+        "复制提示词：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Could not open in ",
+        ""
+      ],
+      "to": [
+        "无法在 ",
+        " 中打开"
+      ]
+    },
+    {
+      "from": [
+        "Couldn't attach “",
+        "”."
+      ],
+      "to": [
+        "无法附加“",
+        "”。"
+      ]
+    },
+    {
+      "from": [
+        "Couldn't find a stock for “",
+        "”."
+      ],
+      "to": [
+        "未找到“",
+        "”的股票。"
+      ]
+    },
+    {
+      "from": [
+        "Couldn't get a quote for “",
+        "”. Try again later."
+      ],
+      "to": [
+        "无法获取“",
+        "”的报价，请稍后重试。"
+      ]
+    },
+    {
+      "from": [
+        "Couldn't merge #",
+        ""
+      ],
+      "to": [
+        "无法合并 #",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Couldn't open ",
+        ""
+      ],
+      "to": [
+        "无法打开 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Couldn’t connect ",
+        ""
+      ],
+      "to": [
+        "无法连接 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Couldn’t look up ",
+        ". Try again later."
+      ],
+      "to": [
+        "无法查询 ",
+        "，请稍后重试。"
+      ]
+    },
+    {
+      "from": [
+        "Couldn’t refresh weather.",
+        ""
+      ],
+      "to": [
+        "无法刷新天气。",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Default Calendar (",
+        "",
+        ")"
+      ],
+      "to": [
+        "默认日历（",
+        "",
+        "）"
+      ]
+    },
+    {
+      "from": [
+        "Delete Reviewer \"",
+        "\""
+      ],
+      "to": [
+        "删除审阅者「",
+        "」"
+      ]
+    },
+    {
+      "from": [
+        "Disable All ",
+        "?"
+      ],
+      "to": [
+        "禁用所有 ",
+        "？"
+      ]
+    },
+    {
+      "from": [
+        "Disconnect ",
+        ""
+      ],
+      "to": [
+        "断开 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Disk ",
+        ""
+      ],
+      "to": [
+        "磁盘 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Domain ",
+        ""
+      ],
+      "to": [
+        "域名 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Edit Domain ",
+        ""
+      ],
+      "to": [
+        "编辑域 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Enter this code on the pairing page Raycast Companion opened in ",
+        ", or click the Raycast Companion icon in its toolbar."
+      ],
+      "to": [
+        "在 ",
+        " 中打开的 Raycast Companion 配对页面输入此代码，或点击其工具栏中的 Raycast Companion 图标。"
+      ]
+    },
+    {
+      "from": [
+        "Failed deactivating ",
+        ""
+      ],
+      "to": [
+        "停用 ",
+        " 失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed importing chats from ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 导入聊天失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to Import From ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 导入失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to add to ",
+        ""
+      ],
+      "to": [
+        "添加到 ",
+        " 失败"
+      ]
+    },
+    {
+      "from": [
+        "Failed to refresh ",
+        ""
+      ],
+      "to": [
+        "刷新 ",
+        " 失败"
+      ]
+    },
+    {
+      "from": [
+        "Forget ",
+        ""
+      ],
+      "to": [
+        "移除 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Forgot ",
+        ""
+      ],
+      "to": [
+        "忘记 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Free on ",
+        ""
+      ],
+      "to": [
+        "",
+        " 免费领"
+      ]
+    },
+    {
+      "from": [
+        "From your ",
+        " subscription."
+      ],
+      "to": [
+        "来自你的 ",
+        " 订阅。"
+      ]
+    },
+    {
+      "from": [
+        "Heading ",
+        ""
+      ],
+      "to": [
+        "朝向 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Hyper Key can't work until a keyboard's ",
+        " key is remapped."
+      ],
+      "to": [
+        "必须先重新映射键盘上的 ",
+        " 键，Hyper Key 才能生效。"
+      ]
+    },
+    {
+      "from": [
+        "Import chats from ",
+        ""
+      ],
+      "to": [
+        "导入来自 ",
+        " 的聊天"
+      ]
+    },
+    {
+      "from": [
+        "Import from ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 导入"
+      ]
+    },
+    {
+      "from": [
+        "Imported chats from ",
+        ""
+      ],
+      "to": [
+        "已从 ",
+        " 导入聊天"
+      ]
+    },
+    {
+      "from": [
+        "Importing chats from ",
+        ""
+      ],
+      "to": [
+        "正在从 ",
+        " 导入聊天"
+      ]
+    },
+    {
+      "from": [
+        "Invitations are disabled for ",
+        "."
+      ],
+      "to": [
+        "",
+        " 已禁用邀请功能。"
+      ]
+    },
+    {
+      "from": [
+        "Join ",
+        ""
+      ],
+      "to": [
+        "加入 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Manage ",
+        ""
+      ],
+      "to": [
+        "管理 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Managed by the ",
+        " extension."
+      ],
+      "to": [
+        "由 ",
+        " 扩展管理。"
+      ]
+    },
+    {
+      "from": [
+        "Merged #",
+        ""
+      ],
+      "to": [
+        "已合并 #",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Next ",
+        ""
+      ],
+      "to": [
+        "下一个 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Night Light, ",
+        ""
+      ],
+      "to": [
+        "夜间模式，",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "No ",
+        "s found"
+      ],
+      "to": [
+        "未找到 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "No flight found for ",
+        ". Try a different flight code."
+      ],
+      "to": [
+        "未找到 ",
+        " 对应的航班，请尝试其他航班号。"
+      ]
+    },
+    {
+      "from": [
+        "No space to ",
+        " widget"
+      ],
+      "to": [
+        "没有空间放置 ",
+        " 小组件"
+      ]
+    },
+    {
+      "from": [
+        "Now using ",
+        ""
+      ],
+      "to": [
+        "当前使用 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "On ",
+        ""
+      ],
+      "to": [
+        "在 ",
+        " 上"
+      ]
+    },
+    {
+      "from": [
+        "Only managers of ",
+        " can invite members."
+      ],
+      "to": [
+        "只有 ",
+        " 的管理员才能邀请成员。"
+      ]
+    },
+    {
+      "from": [
+        "Opening ",
+        "",
+        ""
+      ],
+      "to": [
+        "正在打开 ",
+        "",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Page ",
+        " of ",
+        ""
+      ],
+      "to": [
+        "第 ",
+        " / ",
+        " 页"
+      ]
+    },
+    {
+      "from": [
+        "Pair ",
+        " with Raycast"
+      ],
+      "to": [
+        "将 ",
+        " 与 Raycast 配对"
+      ]
+    },
+    {
+      "from": [
+        "Pair Raycast with the Raycast Companion extension in ",
+        " so it can use that browser."
+      ],
+      "to": [
+        "将 Raycast 与 ",
+        " 中的 Raycast Companion 扩展配对，以便使用此浏览器。"
+      ]
+    },
+    {
+      "from": [
+        "Password for ",
+        ""
+      ],
+      "to": [
+        "",
+        " 的密码"
+      ]
+    },
+    {
+      "from": [
+        "Previous ",
+        ""
+      ],
+      "to": [
+        "上一个 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Project for ",
+        ""
+      ],
+      "to": [
+        "",
+        " 的项目"
+      ]
+    },
+    {
+      "from": [
+        "Pull requests: Draft",
+        ""
+      ],
+      "to": [
+        "拉取请求：草稿",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Quit and reopen Raycast to continue updating",
+        "."
+      ],
+      "to": [
+        "退出并重新打开 Raycast 以继续更新",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast can't open your data because its key is missing from the keychain.\n\nRestore from the automatic backup of ",
+        ", or reset to start fresh."
+      ],
+      "to": [
+        "Raycast 无法打开你的数据，因为其钥匙串条目已丢失。\n\n请从 ",
+        " 的自动备份恢复，或重置以重新开始。"
+      ]
+    },
+    {
+      "from": [
+        "Raycast removes every one of the ",
+        " worktrees that isn't in use, pinned, kept, or open in a window. Uncommitted changes are saved, and a chat's next message brings its worktree back."
+      ],
+      "to": [
+        "Raycast 将移除所有未被使用、未固定、未保留且未在窗口中打开的 ",
+        " 个工作树。未提交的更改会被保存，聊天中的下一条消息会恢复其工作树。"
+      ]
+    },
+    {
+      "from": [
+        "Reasoning Effort for ",
+        ""
+      ],
+      "to": [
+        "",
+        " 的推理力度"
+      ]
+    },
+    {
+      "from": [
+        "Recommended by ",
+        ""
+      ],
+      "to": [
+        "由 ",
+        " 推荐"
+      ]
+    },
+    {
+      "from": [
+        "Record Your Own Hotkey for ",
+        ""
+      ],
+      "to": [
+        "为 ",
+        " 录制自定义快捷键"
+      ]
+    },
+    {
+      "from": [
+        "Refreshed ",
+        ""
+      ],
+      "to": [
+        "已刷新 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Removed ",
+        " ",
+        ""
+      ],
+      "to": [
+        "已移除 ",
+        " ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Removed from ",
+        ""
+      ],
+      "to": [
+        "已从 ",
+        " 移除"
+      ]
+    },
+    {
+      "from": [
+        "Rename ",
+        ""
+      ],
+      "to": [
+        "重命名 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Requires ",
+        " for your entire Mac."
+      ],
+      "to": [
+        "需要 ",
+        " 才能访问你的整台 Mac。"
+      ]
+    },
+    {
+      "from": [
+        "Requires ",
+        "."
+      ],
+      "to": [
+        "需要 ",
+        "。"
+      ]
+    },
+    {
+      "from": [
+        "Restore from the automatic backup of ",
+        ""
+      ],
+      "to": [
+        "从 ",
+        " 的自动备份恢复"
+      ]
+    },
+    {
+      "from": [
+        "Result ",
+        " selected"
+      ],
+      "to": [
+        "已选择结果 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Run ",
+        ""
+      ],
+      "to": [
+        "运行 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Screen History Paused ",
+        ""
+      ],
+      "to": [
+        "屏幕记录已暂停 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Screen History paused until ",
+        ""
+      ],
+      "to": [
+        "屏幕记录已暂停至 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Shared by all of ",
+        "'s commands and widgets, such as accounts."
+      ],
+      "to": [
+        "由 ",
+        " 的所有命令和扩展共用，例如账户。"
+      ]
+    },
+    {
+      "from": [
+        "Show ",
+        " more"
+      ],
+      "to": [
+        "再显示 ",
+        " 项"
+      ]
+    },
+    {
+      "from": [
+        "Show ",
+        ""
+      ],
+      "to": [
+        "显示 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Snippet expansion requires ",
+        " for your entire Mac, not only the apps you chose."
+      ],
+      "to": [
+        "代码片段展开需要为整个 Mac 启用 ",
+        "，而不仅是你选择的应用。"
+      ]
+    },
+    {
+      "from": [
+        "Snippet expansion requires the ",
+        " permission."
+      ],
+      "to": [
+        "代码片段展开需要 ",
+        " 权限。"
+      ]
+    },
+    {
+      "from": [
+        "Switch Branch, on ",
+        ""
+      ],
+      "to": [
+        "切换分支，位于 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "The selected settings and data will be overwritten with the automatic backup of ",
+        ". This can't be undone."
+      ],
+      "to": [
+        "所选设置和数据将被 ",
+        " 的自动备份覆盖，此操作无法撤销。"
+      ]
+    },
+    {
+      "from": [
+        "This turns off every extension and all of their commands, including core Raycast commands. ",
+        ""
+      ],
+      "to": [
+        "这将关闭所有扩展及其全部命令，包括 Raycast 核心命令。",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Total ",
+        ""
+      ],
+      "to": [
+        "总计 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Turn off ",
+        ""
+      ],
+      "to": [
+        "关闭 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Turn on ",
+        ""
+      ],
+      "to": [
+        "打开 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Turn on the Performance Monitor to see each process’s ",
+        " use."
+      ],
+      "to": [
+        "开启性能监视器以查看各进程的 ",
+        " 使用情况。"
+      ]
+    },
+    {
+      "from": [
+        "Unable to set volume to ",
+        "%"
+      ],
+      "to": [
+        "无法将音量设置为 ",
+        "%"
+      ]
+    },
+    {
+      "from": [
+        "Unblock ",
+        ""
+      ],
+      "to": [
+        "解除屏蔽 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Updated to ",
+        " API"
+      ],
+      "to": [
+        "已更新至 ",
+        " API"
+      ]
+    },
+    {
+      "from": [
+        "Uploading ",
+        ""
+      ],
+      "to": [
+        "正在上传 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Use your ",
+        " subscription in Raycast"
+      ],
+      "to": [
+        "在 Raycast 中使用你的 ",
+        " 订阅"
+      ]
+    },
+    {
+      "from": [
+        "Volume set to ",
+        "%"
+      ],
+      "to": [
+        "音量已设为 ",
+        "%"
+      ]
+    },
+    {
+      "from": [
+        "Wakes in ",
+        ""
+      ],
+      "to": [
+        "将在 ",
+        " 后唤醒"
+      ]
+    },
+    {
+      "from": [
+        "Watch Video: ",
+        ""
+      ],
+      "to": [
+        "观看视频：",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "We will email ",
+        " to arrange delivery."
+      ],
+      "to": [
+        "我们将通过电子邮件联系 ",
+        " 安排配送。"
+      ]
+    },
+    {
+      "from": [
+        "Worked for ",
+        ""
+      ],
+      "to": [
+        "已运行 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "Working at ",
+        "? Set up an organization and share what makes you fast with your teammates."
+      ],
+      "to": [
+        "在 ",
+        " 工作？创建一个组织，与团队成员分享你的高效技巧。"
+      ]
+    },
+    {
+      "from": [
+        "You have uncommitted changes on ",
+        ". Bring them to ",
+        ", or leave them on ",
+        " in a stash for later."
+      ],
+      "to": [
+        "你在 ",
+        " 上有未提交的更改。要将它们带到 ",
+        "，还是留在 ",
+        " 并暂存以供日后处理？"
+      ]
+    },
+    {
+      "from": [
+        "Your changes are in the stash \"",
+        "\"."
+      ],
+      "to": [
+        "你的更改已存入暂存区「",
+        "」。"
+      ]
+    },
+    {
+      "from": [
+        "Your earlier changes are in the stash \"",
+        "\"."
+      ],
+      "to": [
+        "你之前的更改已存入暂存「",
+        "」。"
+      ]
+    },
+    {
+      "from": [
+        "exit ",
+        ""
+      ],
+      "to": [
+        "退出 ",
+        ""
+      ]
+    },
+    {
+      "from": [
+        "macOS needs you to confirm Raycast can manage the screenshots in “",
+        "”. Click Grant Access to allow it."
+      ],
+      "to": [
+        "macOS 需要你确认 Raycast 可以管理“",
+        "”中的截图。点击“授予访问权限”以允许。"
+      ]
+    },
+    {
+      "from": [
+        "macOS refused access to “",
+        "”. Grant access to the folder to try again."
+      ],
+      "to": [
+        "macOS 拒绝了访问“",
+        "”的请求。请授予该文件夹访问权限后重试。"
+      ]
+    },
+    {
+      "from": [
+        "s1-i",
+        " activated!"
+      ],
+      "to": [
+        "s1-i",
+        " 已激活！"
+      ]
+    },
+    {
+      "from": [
+        "s2-i",
+        " activated!"
+      ],
+      "to": [
+        "s2-i",
+        " 已激活！"
+      ]
+    },
+    {
+      "from": [
+        "s3-i",
+        " activated!"
+      ],
+      "to": [
+        "s3-i",
+        " 已激活！"
+      ]
+    }
+  ]
+}

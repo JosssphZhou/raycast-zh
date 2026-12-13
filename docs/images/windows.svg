@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="176" viewBox="0 0 360 176">
+  <rect width="360" height="176" rx="18" fill="#1e1924"/>
+  <path transform="translate(161 20) scale(1.6)" d="M3 4h18v16H3ZM3 9h18M11 9v11" fill="none" stroke="#c6a6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="104" fill="#fff" font-size="32" font-weight="600">窗口管理</text>
+    <text x="180" y="143" fill="#c6a6ff" font-size="22">Window Management</text>
+  </g>
+</svg>

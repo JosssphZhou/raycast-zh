@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-CN",
+  "displayName": "简体中文 (Simplified Chinese)",
+  "supportedVersions": [
+    "2.16.2.0"
+  ],
+  "testedArchitecture": "arm64",
+  "resourceBundleSubpath": "Contents/Resources/macos-app_RaycastDesktopApp.bundle/Contents/Resources",
+  "uiProperties": [
+    "title",
+    "description",
+    "label",
+    "children",
+    "text",
+    "aria-label",
+    "placeholder",
+    "message",
+    "subtitle",
+    "tooltip",
+    "searchPlaceholder",
+    "commandsTitle",
+    "hint",
+    "labelAccessory"
+  ],
+  "backendCoreProperties": [
+    "title",
+    "description",
+    "label",
+    "placeholder",
+    "subtitle",
+    "message",
+    "text"
+  ],
+  "backendExtendedProperties": [
+    "title",
+    "label",
+    "placeholder",
+    "subtitle"
+  ],
+  "skipAllFilePrefixes": [
+    "world-countries-",
+    "icons-",
+    "lowlight-",
+    "rehype-highlight-",
+    "rehype-katex-",
+    "dist-",
+    "image-render.worker-",
+    "deferred-mermaid-diagram-",
+    "xterm-surface-",
+    "rolldown-runtime-",
+    "AnimatePresence-",
+    "addMonths-",
+    "isAfter-",
+    "lib-",
+    "proxy-",
+    "url-",
+    "hooks-",
+    "keyed-serial-queue-"
+  ],
+  "skipExtendedFilePrefixes": [
+    "ai-chat-playground-view-",
+    "markdown-",
+    "internal-settings-view-",
+    "debug-settings-view-",
+    "ai-chat-trace-view-"
+  ],
+  "skipJsxChildrenTags": [
+    "style",
+    "script",
+    "code",
+    "pre",
+    "kbd",
+    "textarea"
+  ],
+  "stats": {
+    "coreStaticEntries": 6329,
+    "extendedStaticEntries": 1456,
+    "coreTemplateEntries": 502,
+    "extendedTemplateEntries": 176,
+    "filePrefixOverrideGroups": 1
+  }
+}

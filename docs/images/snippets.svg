@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="176" viewBox="0 0 360 176">
+  <rect width="360" height="176" rx="18" fill="#1e1924"/>
+  <path transform="translate(161 20) scale(1.6)" d="M4 8V4h16v4M12 4v16m-4 0h8" fill="none" stroke="#ff998e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="104" fill="#fff" font-size="32" font-weight="600">创建文本片段</text>
+    <text x="180" y="143" fill="#ff998e" font-size="22">Create Snippet</text>
+  </g>
+</svg>

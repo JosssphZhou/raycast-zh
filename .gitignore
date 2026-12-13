@@ -1,0 +1,32 @@
+# macOS & editor noise
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python / Node local artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Never commit proprietary Raycast binaries, backups, archives, or local configs
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.tar.gz
+*.rayconfig
+*.provisionprofile
+*.p12
+*.cer
+backups/
+dist/
+build/
+tmp/
+.env
+.env.*

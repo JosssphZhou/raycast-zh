@@ -1,0 +1,9 @@
+{
+  "filePrefixOverrides": {
+    "emoji-picker-settings-view-": {
+      "Light": "浅肤色",
+      "Medium": "中等肤色",
+      "Dark": "深肤色"
+    }
+  }
+}

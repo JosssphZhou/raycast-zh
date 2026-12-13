@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="176" viewBox="0 0 360 176">
+  <rect width="360" height="176" rx="18" fill="#1e1924"/>
+  <path transform="translate(161 20) scale(1.6)" d="M3 6h7l2 3h9v10H3ZM6 13h12" fill="none" stroke="#82c3ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="180" y="104" fill="#fff" font-size="32" font-weight="600">搜索文件</text>
+    <text x="180" y="143" fill="#82c3ff" font-size="22">Search Files</text>
+  </g>
+</svg>

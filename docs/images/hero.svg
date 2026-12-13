@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <radialGradient id="glow" cx="83%" cy="100%" r="80%">
+      <stop stop-color="#ff7455"/><stop offset=".4" stop-color="#a62746"/><stop offset=".72" stop-color="#44162e"/><stop offset="1" stop-color="#13111a"/>
+    </radialGradient>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#392830"/><stop offset="1" stop-color="#1d1923"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="28" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffbba8" opacity=".18">
+    <path d="M580 400 980 0M620 400 1020 0M660 400 1060 0M700 400 1100 0M740 400 1140 0M780 400 1180 0"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#fff">
+    <text x="72" y="105" font-size="23" font-weight="600" letter-spacing="3" fill="#ffa697">简体中文  /  macOS</text>
+    <text x="67" y="208" font-size="88" font-weight="720" letter-spacing="-4">raycast-zh</text>
+    <text x="72" y="273" font-size="32" fill="#ede2e9">Raycast in Simplified Chinese</text>
+    <rect x="614" y="73" width="516" height="280" rx="26" fill="#190615" opacity=".3"/>
+    <rect x="614" y="60" width="516" height="280" rx="26" fill="url(#surface)" stroke="#ffffff" stroke-opacity=".32" stroke-width="2"/>
+    <g fill="none" stroke="#d9cad4" stroke-width="3" stroke-linecap="round">
+      <circle cx="656" cy="101" r="11"/><path d="m664 109 10 10M615 142h514" stroke-width="2"/>
+    </g>
+    <text x="696" y="112" font-size="29">剪贴板</text>
+    <path d="M793 84v34" stroke="#ff7667" stroke-width="3"/>
+    <rect x="630" y="159" width="484" height="74" rx="14" fill="#fff" opacity=".09"/>
+    <g stroke="#ff9785" stroke-width="3" fill="none" stroke-linecap="round">
+      <rect x="652" y="181" width="26" height="31" rx="5"/><rect x="659" y="178" width="12" height="7" rx="2" fill="#45353b"/>
+      <path d="M659 194h12m-12 8h8"/>
+    </g>
+    <text x="701" y="206" font-size="28">剪贴板历史</text>
+    <path d="M1079 186v13h-21m7-7-7 7 7 7" fill="none" stroke="#d9cad4" stroke-width="3"/>
+    <text x="652" y="294" fill="#d0bfca" font-size="24">Clipboard History</text>
+    <text x="1088" y="294" text-anchor="end" fill="#ffac9d" font-size="23">zh-CN</text>
+  </g>
+</svg>
